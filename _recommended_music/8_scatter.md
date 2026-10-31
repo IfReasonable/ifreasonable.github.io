@@ -3,7 +3,7 @@
 published: true
 title: "Scatter - A COLORS SHOW"
 artist: "Lila Iké / COLORS"
-album: "Scatter - A COLORS SHOWAPOCALYPSE"
+album: "Scatter - A COLORS SHOW"
 # Smaller numbers appear first. Give each song a different order.
 order: 8
 # Place the album artwork in images/music/, then fill in the path below.
