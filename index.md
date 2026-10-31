@@ -35,7 +35,6 @@ My research lies at the intersection of LLM agents and domain-specific intellige
 I have produced **11 papers as a first or co-first author**, including publications in top-tier conferences and journals such as ICML, KDD, and IEEE TMC.
 
 {: .interests }
-
 I am interested in the end-to-end business logic of AI and how it creates value. I deeply enjoy working with my outstanding collaborators, and I look forward to joining forces with more people to build something bigger together.
 
 </section>
