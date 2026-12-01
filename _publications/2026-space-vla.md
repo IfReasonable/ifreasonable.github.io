@@ -5,7 +5,7 @@ publication_id: "space-vla"
 date: 2026-11-18
 venue: "preprint"
 year: 2026
-authors: "Weiting Ou*, Jiayi Chen*, <strong>Haolong Chen<strong>*, Chaoran Wang, Guangxu Zhu"
+authors: "Weiting Ou*, Jiayi Chen*, <strong>Haolong Chen</strong>*, Chaoran Wang, Guangxu Zhu"
 summary:
 image:
 paperurl:
@@ -15,8 +15,3 @@ codeurl:
 projecturl:
 bibtexurl:
 ---
-
-
-
-
- 
