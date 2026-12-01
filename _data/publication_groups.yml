@@ -38,7 +38,7 @@ themes:
       - telerag
       - domain-foundation-models-small
 
-  # - name: "Other Publications"
-  #   description: ""
-  #   publications:
-      # - domain-foundation-models
+  - name: "Other Publications"
+    description: ""
+    publications:
+      - space-vla
